@@ -8,7 +8,7 @@ description: "Set up, inspect, and manage Woven engagement points, outreach temp
 
 Guidance for agents connected to the **Woven MCP server** (`https://api.woven.ai/mcp/v1`), which the Woven plugin installs. Your client may show its tools with a prefix; the tool names below are the part after it.
 
-This skill covers **engagement points** (email and SMS outreach campaigns), **outreach templates**, **journeys and proposals**, **reengagement check-ins**, and **live A/B split-test experiments**. Research studies (`search_research_studies`), Knowledge Base playbooks/documents (`woven-knowledge-base`), draft review (`woven-response-review`), and conversation/report analysis (`woven-conversation-insights`) are covered by their own skills.
+This skill covers **engagement points** (email and SMS outreach campaigns), **outreach templates**, **journeys and proposals**, **reengagement check-ins**, and **live A/B split-test experiments**. Knowledge Base playbooks/documents (`woven-knowledge-base`), draft review (`woven-response-review`), and conversation/report analysis (`woven-conversation-insights`) are covered by their own skills.
 
 ## MCP tools
 

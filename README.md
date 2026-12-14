@@ -2,7 +2,7 @@
 
 Official [Woven](https://woven.ai) plugins for Claude and Codex.
 
-The `woven` plugin connects your AI assistant to your Woven account through the Woven MCP server (`https://api.woven.ai/mcp/v1`). Once connected you can review and send AI-drafted replies, explore customer conversations, facets, and reports, and manage engagement points, outreach templates, playbooks, context documents, and research studies. It also includes skills that guide the assistant through each of these workflows.
+The `woven` plugin connects your AI assistant to your Woven account through the Woven MCP server (`https://api.woven.ai/mcp/v1`). Once connected you can review and send AI-drafted replies, explore customer conversations, facets, and reports, and manage engagement points, outreach templates, playbooks, and context documents. It also includes skills that guide the assistant through each of these workflows.
 
 You need a Woven account. If you don't have one, [sign up](https://login.woven.ai/sign-up), or ask a Woven admin on your team to invite you to your company's account. The first time the assistant uses a Woven tool, it asks you to sign in with your Woven login. What you can do depends on your role in Woven.
 
@@ -44,7 +44,6 @@ In the Codex app, add the marketplace the same way and install Woven from the Pl
 | `woven-conversation-insights` | Explore conversations, facets, tags, contact profiles, verbatim quotes, and reports. |
 | `woven-engagement-points` | Set up and manage engagement points, outreach templates, journeys, reengagement, and split tests. |
 | `woven-knowledge-base` | Search and edit playbooks and context documents, see why the AI wrote a reply, and give feedback. |
-| `research-study-setup` | Create and edit research studies and interview guides, get test links, and read sessions. |
 
 Sending a reply, resuming outreach, or concluding an experiment reaches real customers, so the assistant asks you to confirm before it runs those tools.
 

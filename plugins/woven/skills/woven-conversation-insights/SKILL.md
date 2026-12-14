@@ -8,7 +8,7 @@ description: "Explore customer conversations, semantic conversation facets, cont
 
 Guidance for agents connected to the **Woven MCP server** (`https://api.woven.ai/mcp/v1`), which the Woven plugin installs. Your client may show its tools with a prefix; the tool names below are the part after it.
 
-This skill covers **read-only discovery and analysis** across **conversations**, **conversation facets**, **contact profiles**, and **published reports**. Reviewing or sending pending drafts (`woven-response-review`), editing playbooks or documents (`woven-knowledge-base`), managing engagement points (`woven-engagement-points`), and setting up research studies (`research-study-setup`) are covered by their own skills.
+This skill covers **read-only discovery and analysis** across **conversations**, **conversation facets**, **contact profiles**, and **published reports**. Reviewing or sending pending drafts (`woven-response-review`), editing playbooks or documents (`woven-knowledge-base`), and managing engagement points (`woven-engagement-points`) are covered by their own skills.
 
 ## MCP tools
 

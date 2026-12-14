@@ -1,7 +1,7 @@
 {
   "name": "woven",
-  "version": "0.1.1",
-  "description": "Connect to your Woven account: review and send AI drafts, explore customer conversations and reports, and manage engagement points, playbooks, and research studies.",
+  "version": "0.1.2",
+  "description": "Connect to your Woven account: review and send AI drafts, explore customer conversations and reports, and manage engagement points and playbooks.",
   "author": {
     "name": "Woven",
     "url": "https://woven.ai"
@@ -15,7 +15,7 @@
   "interface": {
     "displayName": "Woven",
     "shortDescription": "Review AI drafts and explore customer conversations in Woven.",
-    "longDescription": "Connect to your Woven account to review and send AI-drafted replies, explore customer conversations, facets, and reports, and manage engagement points, outreach templates, playbooks, context documents, and research studies.",
+    "longDescription": "Connect to your Woven account to review and send AI-drafted replies, explore customer conversations, facets, and reports, and manage engagement points, outreach templates, playbooks, and context documents.",
     "developerName": "Woven",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
