@@ -9,7 +9,7 @@
     {
       "name": "woven",
       "source": "./plugins/woven",
-      "description": "Connect to your Woven account: review and send AI drafts, explore customer conversations and reports, and manage engagement points, playbooks, and research studies.",
+      "description": "Connect to your Woven account: review and send AI drafts, explore customer conversations and reports, and manage engagement points and playbooks.",
       "category": "productivity"
     }
   ]

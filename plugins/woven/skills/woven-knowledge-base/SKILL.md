@@ -8,7 +8,7 @@ description: "Search, author, validate, and manage Woven Knowledge Base playbook
 
 Guidance for agents connected to the **Woven MCP server** (`https://api.woven.ai/mcp/v1`), which the Woven plugin installs. Your client may show its tools with a prefix; the tool names below are the part after it.
 
-This skill covers **Knowledge Base playbooks**, **Knowledge Base documents**, **AI response context and guardrails**, and **external reviewer feedback**. Approving or sending pending drafts (`woven-response-review`), managing engagement points/templates (`woven-engagement-points`), setting up research studies (`research-study-setup`), and analyzing conversations or reports (`woven-conversation-insights`) are covered by their own skills.
+This skill covers **Knowledge Base playbooks**, **Knowledge Base documents**, **AI response context and guardrails**, and **external reviewer feedback**. Approving or sending pending drafts (`woven-response-review`), managing engagement points/templates (`woven-engagement-points`), and analyzing conversations or reports (`woven-conversation-insights`) are covered by their own skills.
 
 ## MCP tools
 
@@ -45,7 +45,7 @@ This skill covers **Knowledge Base playbooks**, **Knowledge Base documents**, **
 
 | Tool | Purpose |
 |------|---------|
-| `search_feedback` | List human reviewer feedback on an engagement point or research study (`sortBy`: `created_at` or `score`) |
+| `search_feedback` | List human reviewer feedback on an engagement point (`sortBy`: `created_at` or `score`) |
 | `get_feedback` | Hydrated feedback items (up to 10 `feedbackIds`) with score, comment, creator, and draft/message/session context |
 | `submit_feedback` | **[WRITE]** Submit human rating (`score` 0–1) and optional `comment` on a draft, message, or research session summary |
 | `update_feedback` | **[WRITE]** Update `score`, `comment`, or `key` on an existing external human feedback entry |
@@ -94,7 +94,7 @@ Documents live in four Dashboard categories (`category` parameter on `search_doc
 
 ### 4. Reading and submitting reviewer feedback
 
-1. **Browse** — Call `search_feedback` with `engagementPointId` (accepts either an engagement point ID from `search_engagement_points` or a research study ID from `search_research_studies`), then `get_feedback` (up to 10 `feedbackIds`) for full context.
+1. **Browse** — Call `search_feedback` with `engagementPointId` (an engagement point ID from `search_engagement_points`), then `get_feedback` (up to 10 `feedbackIds`) for full context.
 2. **Submit or update** — Confirm the target, `score`, and `comment` with the user before calling `submit_feedback` or `update_feedback`:
    - `entityType`: `"draft_message"`, `"draft_sms_message"`, `"email_message"`, `"sms_message"`, or `"research_session"`.
    - `score`: `0` (thumbs down / negative) to `1` (thumbs up / positive). For `"research_session"`, `score` must be `0` or `1` and `key` defaults to `"research_session_summary"` (rating a session summary again replaces its existing summary rating).
